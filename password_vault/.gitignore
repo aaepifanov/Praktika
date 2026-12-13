@@ -1,0 +1,5 @@
+vault.json
+*.tmp
+.venv/
+__pycache__/
+.idea/
